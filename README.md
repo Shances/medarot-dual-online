@@ -67,6 +67,8 @@ O launcher e o instalador conferem esses hashes antes de começar (`manifesto.js
 
 ### Linux
 
+**Pronto:** baixe `Medarot-Dual-Online-Linux.tar.gz` em **Releases**, extraia, instale `build-essential` e rode `./iniciar.sh` (detalhes no `LEIAME.md` do pacote). Ou compile tudo na sua máquina:
+
 ```bash
 git clone https://github.com/Shances/medarot-dual-online
 cd medarot-dual-online/linux
