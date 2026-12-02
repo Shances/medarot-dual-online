@@ -1,0 +1,20 @@
+[package]
+name = "sala-medarot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+postcard = { version = "1.0", default-features = false, features = ["use-std"] }
+
+[[bin]]
+name = "sala-medarot"
+path = "src/main.rs"
+
+[[bin]]
+name = "cliente_teste"
+path = "src/bin/cliente_teste.rs"
+
+[[bin]]
+name = "lista_salas"
+path = "src/bin/lista_salas.rs"

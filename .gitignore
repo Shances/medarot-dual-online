@@ -1,0 +1,30 @@
+# nunca versionar o jogo nem nada derivado dele
+*.3ds
+*.cci
+*.cia
+*.cxi
+*.3dsx
+*.so
+*.dll
+*.dylib
+saida_c/
+generated/
+*.hints.local
+romfs/
+exefs/
+code_decompressed.bin
+# saves e dados do jogador
+save*/
+dados*/
+all.dat
+# configuração do grupo (endereço do servidor)
+servidor.txt
+config.toml
+# build e capturas
+target/
+target-*/
+gravacoes/
+*.replay.gravado
+*.log
+*.tempo.csv
+.DS_Store

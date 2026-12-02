@@ -1,0 +1,10 @@
+[package]
+name = "zakuro-cpu"
+version = "0.2.33"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+zakuro-common = { path = "../zakuro-common" }
+log = "0.4"
+serde = { version = "1", features = ["derive"] }

@@ -1,0 +1,41 @@
+[package]
+name = "medarot-host"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+publish = false
+description = "Host nativo unificado (GPU Vulkan, multijogador UDS, painel por cena) que roda o código recompilado do Medarot Dual"
+
+[lib]
+name = "medarot_host"
+path = "src/lib.rs"
+
+[[bin]]
+name = "medarot-host"
+path = "src/main.rs"
+
+[dependencies]
+# a ABI do 3dsrecomp (versão 8), copiada em ref/abi; a feature padrão "load" abre a .so com libloading
+recomp-abi = { path = "ref/abi" }
+
+zakuro-cpu = { path = "vendor/zakuro-cpu" }
+zakuro-gpu = { path = "vendor/zakuro-gpu", features = ["vulkan"] }
+zakuro-common = { path = "vendor/zakuro-common" }
+png = "0.18"
+winit = "0.30"
+env_logger = "0.11"
+log = "0.4"
+cpal = "0.16"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+minifb = "0.28"
+gilrs = "0.11.2"
+symphonia-codec-aac = "0.6"
+symphonia-core = "0.6"
+serde = { version = "1.0", features = ["derive"] }
+postcard = { version = "1.1.3", default-features = false, features = ["use-std"] }
+sha1 = "0.10.7"
+
+[workspace]
+
+[profile.release]
+debug = 1

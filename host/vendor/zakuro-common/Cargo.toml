@@ -1,0 +1,10 @@
+[package]
+name = "zakuro-common"
+version = "0.2.33"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+log = "0.4"
+thiserror = "2"
+bitflags = { version = "2", features = ["serde"] }
